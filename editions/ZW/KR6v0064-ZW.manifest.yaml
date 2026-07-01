@@ -1,0 +1,1386 @@
+canonical_identifier: bkk:krp/KR6v0064/ZW/v1
+canonical_location: https://kanripo.org/bkk/KR6v0064/ZW/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 地藏慈悲救苦薦福利生道場儀
+  identifiers:
+    krp: KR6v0064
+    cbeta: ZW06n0052
+    cbeta_old_id: ZW06n0052
+    authorityid: CA0008457
+    json_key: ZW0052
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW06/ZW06n0052.xml
+    old_id: ZW06n0052
+  edition:
+    short: ZW
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0064_000-ZW.yaml, hash: 'sha256:75cac34b3bdc732c9913d42520a98efd44e2574b65b4a236eeed2347fa1b0268'}
+  - {seq: 1, filename: KR6v0064_001-ZW.yaml, hash: 'sha256:4dce48e2c24c3b53f61e4597266c26ff5db8115600a8bbfcf4f57f3b27e81249'}
+  - {seq: 2, filename: KR6v0064_002-ZW.yaml, hash: 'sha256:a32a17cc368093f121c74173630a6f7ebd36b3dcb935bc0de0e84ee11df38a14'}
+  - {seq: 3, filename: KR6v0064_003-ZW.yaml, hash: 'sha256:1b4b0ac5712a5523da8a3b27026a08409b2e74cf72167032fe85fbaf7a24e24b'}
+  - {seq: 4, filename: KR6v0064_004-ZW.yaml, hash: 'sha256:8c851b453e30c29c21d9d2549f50c12fe9f141ba012fe1aac0945ef3e3737013'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0064_000-ZW.markers.yaml, hash: 'sha256:b8a88e20048b7f32fd4340d387264ca80aff27ead0315caa57315a4fd4606608'}
+  - {seq: 1, role: markers, filename: assets/KR6v0064_001-ZW.markers.yaml, hash: 'sha256:f14efac5be3f9605005292e173dc2b8663d39399c0f883c482e04d01fc451dc1'}
+  - {seq: 2, role: markers, filename: assets/KR6v0064_002-ZW.markers.yaml, hash: 'sha256:305ec77c7ea05aa4ee31c6ff17464d1d66a8434f19a2c74d0dc4ec32f477ce72'}
+  - {seq: 3, role: markers, filename: assets/KR6v0064_003-ZW.markers.yaml, hash: 'sha256:f96211b8c9a55db105d767ff39a60e19ecbac974de0c5e936abe458bc5e38106'}
+  - {seq: 4, role: markers, filename: assets/KR6v0064_004-ZW.markers.yaml, hash: 'sha256:9598154c87c6a4b5ac0ceac4dbbb8edb5781a43340c44d31d98012f0e3991661'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0064_ZW_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 題解
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0064_ZW_000-mulu-2
+    span:
+    - front
+    - 258
+    - 258
+  label: 錄文
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0064_ZW_000-mulu-3
+    span:
+    - front
+    - 260
+    - 260
+  label: 地藏慈悲救苦薦福利生道場儀文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0064_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 5455
+  label: '地藏慈悲救苦薦福利生
+
+    道場儀文上'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0064_ZW_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 壇前教誡
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0064_ZW_001-mulu-2
+    span:
+    - body
+    - 2978
+    - 2978
+  label: 禮請聖賢
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0064_ZW_001-mulu-3
+    span:
+    - body
+    - 3657
+    - 3657
+  label: 第一時入壇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0064_ZW_001-mulu-4
+    span:
+    - body
+    - 4392
+    - 4392
+  label: 第一時陞座
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0064_ZW_002-juan-start
+    span:
+    - body
+    - 0
+    - 6964
+  label: 地藏慈悲救苦薦福利生道場儀文下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0064_ZW_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 第二時入壇
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0064_ZW_002-mulu-2
+    span:
+    - body
+    - 729
+    - 729
+  label: 第二時陞座
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0064_ZW_002-mulu-3
+    span:
+    - body
+    - 2038
+    - 2038
+  label: 第三時入壇
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0064_ZW_002-mulu-4
+    span:
+    - body
+    - 2657
+    - 2657
+  label: 第三時陞座
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0064_ZW_002-mulu-5
+    span:
+    - body
+    - 6124
+    - 6124
+  label: 事法供養
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0064_ZW_002-mulu-6
+    span:
+    - body
+    - 6460
+    - 6460
+  label: 禮別聖賢
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0064_ZW_002-mulu-7
+    span:
+    - body
+    - 6964
+    - 6964
+  label: 地藏慈悲救苦薦福利生道場儀提綱
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0064_ZW_003-juan-start
+    span:
+    - body
+    - 0
+    - 7121
+  label: 地藏慈悲救苦薦福利生道場儀提綱
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0064_ZW_003-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 壇前教誡
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0064_ZW_003-mulu-2
+    span:
+    - body
+    - 1162
+    - 1162
+  label: 登壇告白
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0064_ZW_003-mulu-3
+    span:
+    - body
+    - 1284
+    - 1284
+  label: 入壇禮請
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0064_ZW_003-mulu-4
+    span:
+    - body
+    - 3055
+    - 3055
+  label: 第一時入壇
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0064_ZW_003-mulu-5
+    span:
+    - body
+    - 3257
+    - 3257
+  label: 第一時陞座
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0064_ZW_003-mulu-6
+    span:
+    - body
+    - 4357
+    - 4357
+  label: 第二時入壇
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0064_ZW_003-mulu-7
+    span:
+    - body
+    - 4498
+    - 4498
+  label: 第二時陞座
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0064_ZW_003-mulu-8
+    span:
+    - body
+    - 5770
+    - 5770
+  label: 第三時入壇
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0064_ZW_003-mulu-9
+    span:
+    - body
+    - 5972
+    - 5972
+  label: 第三時陞座
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0064_ZW_003-mulu-10
+    span:
+    - body
+    - 7068
+    - 7068
+  label: 事法供養
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0064_ZW_003-mulu-11
+    span:
+    - body
+    - 7121
+    - 7121
+  label: 地藏慈悲救苦薦福利生道場密教
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-juan-start
+    span:
+    - body
+    - 0
+    - 6963
+  label: 地藏慈悲救苦薦福利生道場密教
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 壇前教誡
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-2
+    span:
+    - body
+    - 27
+    - 27
+  label: 大明神咒經
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-3
+    span:
+    - body
+    - 345
+    - 345
+  label: 加持咒柴陀羅尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-4
+    span:
+    - body
+    - 444
+    - 444
+  label: 誦大悲咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-5
+    span:
+    - body
+    - 883
+    - 883
+  label: 加持咒油陀羅尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-6
+    span:
+    - body
+    - 982
+    - 982
+  label: 東方阿閦佛滅罪神咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-7
+    span:
+    - body
+    - 1151
+    - 1151
+  label: 求聰明神咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-8
+    span:
+    - body
+    - 1223
+    - 1223
+  label: 加持咒水香米陀羅尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-9
+    span:
+    - body
+    - 1232
+    - 1232
+  label: 咒水真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-10
+    span:
+    - body
+    - 1276
+    - 1276
+  label: 咒香真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-11
+    span:
+    - body
+    - 1322
+    - 1322
+  label: 咒米真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-12
+    span:
+    - body
+    - 1372
+    - 1372
+  label: 加持梵語心經陀羅尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-13
+    span:
+    - body
+    - 1983
+    - 1983
+  label: 入壇啟請
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-14
+    span:
+    - body
+    - 1987
+    - 1987
+  label: 加持淨三業真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-15
+    span:
+    - body
+    - 2042
+    - 2042
+  label: 加持焚香真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-16
+    span:
+    - body
+    - 2085
+    - 2085
+  label: 加持灑淨真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-17
+    span:
+    - body
+    - 2164
+    - 2164
+  label: 加持淨壇真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-18
+    span:
+    - body
+    - 2212
+    - 2212
+  label: 加持結界真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-19
+    span:
+    - body
+    - 2265
+    - 2265
+  label: 加持散花真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-20
+    span:
+    - body
+    - 2317
+    - 2317
+  label: 加持三寶出定真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-21
+    span:
+    - body
+    - 2425
+    - 2425
+  label: 加持啟告諸佛真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-22
+    span:
+    - body
+    - 2478
+    - 2478
+  label: 加持請諸佛真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-23
+    span:
+    - body
+    - 2520
+    - 2520
+  label: 加持求見佛真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-24
+    span:
+    - body
+    - 2567
+    - 2567
+  label: 加持禮拜真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-25
+    span:
+    - body
+    - 2614
+    - 2614
+  label: 加持普禮聖眾真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-26
+    span:
+    - body
+    - 2692
+    - 2692
+  label: 加持獻花寶座真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-27
+    span:
+    - body
+    - 2737
+    - 2737
+  label: 加持淨金輪座真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-28
+    span:
+    - body
+    - 2781
+    - 2781
+  label: 加持聖賢降真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-29
+    span:
+    - body
+    - 2827
+    - 2827
+  label: 加持天府真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-30
+    span:
+    - body
+    - 2876
+    - 2876
+  label: 加持地府真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-31
+    span:
+    - body
+    - 2919
+    - 2919
+  label: 加持水府真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-32
+    span:
+    - body
+    - 2962
+    - 2962
+  label: 加持閻羅王真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-33
+    span:
+    - body
+    - 3010
+    - 3010
+  label: 第一時入壇
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-34
+    span:
+    - body
+    - 3021
+    - 3021
+  label: 加持諸佛出定真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-35
+    span:
+    - body
+    - 3066
+    - 3066
+  label: 加持警覺真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-36
+    span:
+    - body
+    - 3107
+    - 3107
+  label: 振金鈴真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-37
+    span:
+    - body
+    - 3161
+    - 3161
+  label: 加持普禮聖眾真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-38
+    span:
+    - body
+    - 3212
+    - 3212
+  label: 加持獻花寶座真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-39
+    span:
+    - body
+    - 3257
+    - 3257
+  label: 加持淨金輪座真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-40
+    span:
+    - body
+    - 3301
+    - 3301
+  label: 加持聖賢降真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-41
+    span:
+    - body
+    - 3346
+    - 3346
+  label: 第一時陞座
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-42
+    span:
+    - body
+    - 3350
+    - 3350
+  label: 加持華嚴字母真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-43
+    span:
+    - body
+    - 3479
+    - 3479
+  label: 加持結跏趺座真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-44
+    span:
+    - body
+    - 3536
+    - 3536
+  label: 加持獻花寶座真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-45
+    span:
+    - body
+    - 3581
+    - 3581
+  label: 加持聖賢座真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-46
+    span:
+    - body
+    - 3626
+    - 3626
+  label: 加持禮拜聖賢真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-47
+    span:
+    - body
+    - 3726
+    - 3726
+  label: 加持佛慈護真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-48
+    span:
+    - body
+    - 3773
+    - 3773
+  label: 佛寶真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-49
+    span:
+    - body
+    - 3814
+    - 3814
+  label: 法寶真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-50
+    span:
+    - body
+    - 3867
+    - 3867
+  label: 僧寶真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-51
+    span:
+    - body
+    - 3927
+    - 3927
+  label: 二權菩薩真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-52
+    span:
+    - body
+    - 3977
+    - 3977
+  label: 加持阿羅漢真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-53
+    span:
+    - body
+    - 4029
+    - 4029
+  label: 第二時入壇
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-54
+    span:
+    - body
+    - 4034
+    - 4034
+  label: 加持諸佛出定真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-55
+    span:
+    - body
+    - 4138
+    - 4138
+  label: 加持普禮聖眾真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-56
+    span:
+    - body
+    - 4234
+    - 4234
+  label: 加持獻花寶座真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-57
+    span:
+    - body
+    - 4279
+    - 4279
+  label: 加持淨金輪座真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-58
+    span:
+    - body
+    - 4323
+    - 4323
+  label: 加持聖賢降真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-59
+    span:
+    - body
+    - 4373
+    - 4373
+  label: 第二時陞座
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-60
+    span:
+    - body
+    - 4377
+    - 4377
+  label: 加持楞嚴字母伽陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-61
+    span:
+    - body
+    - 4479
+    - 4479
+  label: 加持發菩提心真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-62
+    span:
+    - body
+    - 4525
+    - 4525
+  label: 加持廣大心真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-63
+    span:
+    - body
+    - 4570
+    - 4570
+  label: 加持大願心真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-64
+    span:
+    - body
+    - 4617
+    - 4617
+  label: 加持大悲心真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-65
+    span:
+    - body
+    - 4668
+    - 4668
+  label: 加持生難遭想真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-66
+    span:
+    - body
+    - 4727
+    - 4727
+  label: 加持閻羅王真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-67
+    span:
+    - body
+    - 4775
+    - 4775
+  label: 加持諸鬼神真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-68
+    span:
+    - body
+    - 4791
+    - 4791
+  label: 加持破地獄真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-69
+    span:
+    - body
+    - 4863
+    - 4863
+  label: 加持滅惡趣真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-70
+    span:
+    - body
+    - 4931
+    - 4931
+  label: 加持發正覺真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-71
+    span:
+    - body
+    - 4977
+    - 4977
+  label: 加持教法流通咒真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-72
+    span:
+    - body
+    - 5056
+    - 5056
+  label: 加持堅固心真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-73
+    span:
+    - body
+    - 5102
+    - 5102
+  label: 加持解脫真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-74
+    span:
+    - body
+    - 5152
+    - 5152
+  label: 第三時入壇
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-75
+    span:
+    - body
+    - 5157
+    - 5157
+  label: 加持諸佛出定真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-76
+    span:
+    - body
+    - 5200
+    - 5200
+  label: 加持諸佛集會真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-77
+    span:
+    - body
+    - 5245
+    - 5245
+  label: 加持聖賢降真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-78
+    span:
+    - body
+    - 5325
+    - 5325
+  label: 加持獻花寶座真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-79
+    span:
+    - body
+    - 5370
+    - 5370
+  label: 加持淨金輪座真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-80
+    span:
+    - body
+    - 5414
+    - 5414
+  label: 加持聖賢座真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-81
+    span:
+    - body
+    - 5461
+    - 5461
+  label: 第三時陞座
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-82
+    span:
+    - body
+    - 5463
+    - 5463
+  label: 加持三寶字母真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-83
+    span:
+    - body
+    - 5530
+    - 5530
+  label: 加持解冤結真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-84
+    span:
+    - body
+    - 5574
+    - 5574
+  label: 加持解百生仇讎咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-85
+    span:
+    - body
+    - 5632
+    - 5632
+  label: 加持召罪障真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-86
+    span:
+    - body
+    - 5689
+    - 5689
+  label: 加持懺罪真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-87
+    span:
+    - body
+    - 5801
+    - 5801
+  label: 加持摧罪障真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-88
+    span:
+    - body
+    - 5893
+    - 5893
+  label: 加持破地獄真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-89
+    span:
+    - body
+    - 5937
+    - 5937
+  label: 加持摧三惡趣真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-90
+    span:
+    - body
+    - 6025
+    - 6025
+  label: 加持勝幡引路真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-91
+    span:
+    - body
+    - 6104
+    - 6104
+  label: 加持求見佛真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-92
+    span:
+    - body
+    - 6207
+    - 6207
+  label: 加持願成就真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-93
+    span:
+    - body
+    - 6281
+    - 6281
+  label: 加持往生淨土真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-94
+    span:
+    - body
+    - 6413
+    - 6413
+  label: 事法供養
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-95
+    span:
+    - body
+    - 6417
+    - 6417
+  label: 加持五供養真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-96
+    span:
+    - body
+    - 6424
+    - 6424
+  label: 香供養真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-97
+    span:
+    - body
+    - 6483
+    - 6483
+  label: 花供養真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-98
+    span:
+    - body
+    - 6542
+    - 6542
+  label: 燈供養真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-99
+    span:
+    - body
+    - 6601
+    - 6601
+  label: 塗供養真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-100
+    span:
+    - body
+    - 6660
+    - 6660
+  label: 果供養真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-101
+    span:
+    - body
+    - 6719
+    - 6719
+  label: 普供養真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-102
+    span:
+    - body
+    - 6784
+    - 6784
+  label: 禮別聖賢
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-103
+    span:
+    - body
+    - 6788
+    - 6788
+  label: 心月圓滿咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-104
+    span:
+    - body
+    - 6805
+    - 6805
+  label: 奉送聖賢咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-105
+    span:
+    - body
+    - 6880
+    - 6880
+  label: 散金剛界真言
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0064_ZW_004-mulu-106
+    span:
+    - body
+    - 6908
+    - 6908
+  label: 發遣鬼神真言
+  type: mulu
+  level: 1
+hash: sha256:267a8640fbda58fabe0ec41f0be1e9aa531e6e9b794dddab5f5883f6cdc0e2e8

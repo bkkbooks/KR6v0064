@@ -49,6 +49,7 @@ markers:
   - {type: xml-element, offset: 160, content: '', id: pZW06p0227a0701_end, name: p, role: close, attrs: {'xml:id': pZW06p0227a0701, style: 'margin-left:0em;text-indent:2em'}}
   - {type: line-break, offset: 160, content: '', id: KR6v0064_ZW_000-0227a12, ed: ZW, 'n': 0227a12}
   - {type: xml-element, offset: 160, content: '', id: pZW06p0227a1201, name: p, role: open, attrs: {'xml:id': pZW06p0227a1201, style: 'margin-left:0em;text-indent:2em'}}
+  - {type: substitution, offset: 170, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
   - {type: punctuation, offset: 171, content: ，, id: KR6v0064_ZW_000-bkkpn24}
   - {type: punctuation, offset: 181, content: 。, id: KR6v0064_ZW_000-bkkpn25}
   - {type: xml-element, offset: 181, content: '', id: pZW06p0227a1201_end, name: p, role: close, attrs: {'xml:id': pZW06p0227a1201, style: 'margin-left:0em;text-indent:2em'}}
@@ -71,9 +72,10 @@ markers:
   - {type: line-break, offset: 258, content: '', id: KR6v0064_ZW_000-0227a17, ed: ZW, 'n': 0227a17}
   - {type: line-break, offset: 258, content: '', id: KR6v0064_ZW_000-0227a18, ed: ZW, 'n': 0227a18}
   - {type: punctuation, offset: 258, content: 〔, id: KR6v0064_ZW_000-bkkpn36}
+  - {type: substitution, offset: 258, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
   - {type: punctuation, offset: 260, content: 〕, id: KR6v0064_ZW_000-bkkpn37}
   - {type: line-break, offset: 260, content: '', id: KR6v0064_ZW_000-0227a19, ed: ZW, 'n': 0227a19}
   - {type: line-break, offset: 260, content: '', id: KR6v0064_ZW_000-0227a20, ed: ZW, 'n': 0227a20}
   body: []
   back: []
-hash: sha256:81a15f3232d5825792858de37dd31da5c66e907107a3ee06bfda63bf3a747c9a
+hash: sha256:2dce73305ad29851c72d233b3684a2bf7b414fd48196cd3fe7df86bb8a2a6293

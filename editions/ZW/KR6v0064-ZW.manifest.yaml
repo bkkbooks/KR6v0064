@@ -19,13 +19,13 @@ metadata:
     short: ZW
 assets:
   parts:
-  - {seq: 0, filename: KR6v0064_000-ZW.yaml, hash: 'sha256:75cac34b3bdc732c9913d42520a98efd44e2574b65b4a236eeed2347fa1b0268'}
+  - {seq: 0, filename: KR6v0064_000-ZW.yaml, hash: 'sha256:d051b9f22d9e802659736a6d6b1097161532226cf26fa9872bd2efcab7f92307'}
   - {seq: 1, filename: KR6v0064_001-ZW.yaml, hash: 'sha256:4dce48e2c24c3b53f61e4597266c26ff5db8115600a8bbfcf4f57f3b27e81249'}
   - {seq: 2, filename: KR6v0064_002-ZW.yaml, hash: 'sha256:a32a17cc368093f121c74173630a6f7ebd36b3dcb935bc0de0e84ee11df38a14'}
   - {seq: 3, filename: KR6v0064_003-ZW.yaml, hash: 'sha256:1b4b0ac5712a5523da8a3b27026a08409b2e74cf72167032fe85fbaf7a24e24b'}
   - {seq: 4, filename: KR6v0064_004-ZW.yaml, hash: 'sha256:8c851b453e30c29c21d9d2549f50c12fe9f141ba012fe1aac0945ef3e3737013'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0064_000-ZW.markers.yaml, hash: 'sha256:b8a88e20048b7f32fd4340d387264ca80aff27ead0315caa57315a4fd4606608'}
+  - {seq: 0, role: markers, filename: assets/KR6v0064_000-ZW.markers.yaml, hash: 'sha256:036d97834bd5245e4b3bc61fa0c5790397416851178843e7c28060c54ffcf691'}
   - {seq: 1, role: markers, filename: assets/KR6v0064_001-ZW.markers.yaml, hash: 'sha256:f14efac5be3f9605005292e173dc2b8663d39399c0f883c482e04d01fc451dc1'}
   - {seq: 2, role: markers, filename: assets/KR6v0064_002-ZW.markers.yaml, hash: 'sha256:305ec77c7ea05aa4ee31c6ff17464d1d66a8434f19a2c74d0dc4ec32f477ce72'}
   - {seq: 3, role: markers, filename: assets/KR6v0064_003-ZW.markers.yaml, hash: 'sha256:f96211b8c9a55db105d767ff39a60e19ecbac974de0c5e936abe458bc5e38106'}
@@ -35,7 +35,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0064_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 題解
@@ -45,7 +45,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0064_ZW_000-mulu-2
     span:
-    - front
+    - body
     - 258
     - 258
   label: 錄文
@@ -55,7 +55,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0064_ZW_000-mulu-3
     span:
-    - front
+    - body
     - 260
     - 260
   label: 地藏慈悲救苦薦福利生道場儀文
@@ -1383,4 +1383,4 @@ table_of_contents:
   label: 發遣鬼神真言
   type: mulu
   level: 1
-hash: sha256:267a8640fbda58fabe0ec41f0be1e9aa531e6e9b794dddab5f5883f6cdc0e2e8
+hash: sha256:c7344be320a9e0e1ecbff408e527dd029d54838a87067fb32ba821e0fa7c80ed
